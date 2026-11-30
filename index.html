@@ -131,7 +131,7 @@
             </div>
             <div class="p-more" id="proj-leadscout-more">
               <h4>How I know it works</h4>
-              <p class="p-proof">77 tests on SQLite and PostgreSQL with CI on every push, accounts with secure sessions and password reset, a rules fallback when the AI hits its rate limit, and an interactive 3D landing page. Deployed live.</p>
+              <p class="p-proof">154 tests on SQLite and PostgreSQL with CI on every push, few-shot prompting measured against a zero-shot baseline, accounts with secure sessions and password reset, a rules fallback when the AI hits its rate limit, and an interactive 3D landing page. Deployed live.</p>
               <h4>The hardest part</h4>
               <p class="p-challenge">Groq retired the model I was using halfway through, and the free tier allows only 8,000 tokens a minute. I switched models, capped every request, and added a rules fallback so scoring never stops when the AI hits its limit.</p>
             </div>
@@ -157,8 +157,65 @@
           </div>
         </article>
         <div class="p-group" role="heading" aria-level="3"><span>AI and product thinking</span><small>Built around how people actually use them</small></div>
-        <article class="project reveal" id="proj-pitchmirror" data-skills="agents speech backend frontend">
+        <article class="project reveal" id="proj-forgeai" data-skills="agents backend reliability">
           <span class="num" aria-hidden="true">04</span>
+          <div class="p-head">
+            <h3 class="p-name">ForgeAI</h3>
+            <p class="tags"><span>Python</span><span>Open LLMs</span><span>RAG</span><span>LLM judge</span><span>FastAPI</span></p>
+          </div>
+          <div class="p-body">
+            <p class="p-what">The agent that builds agents. Give it a short brief and a folder of documents: it interviews you, checks whether the documents can actually support what you asked for, builds a grounded agent with only the tools it needs, writes its own exam, grades the agent and fixes its failures.</p>
+            <div class="p-actions">
+            <a href="https://forgeai-jimj.onrender.com" target="_blank" rel="noopener">Try it<span class="sr-only">: ForgeAI (opens in a new tab)</span></a>
+            <a href="https://github.com/Maggiee18/forgeai" target="_blank" rel="noopener">Code<span class="sr-only">: ForgeAI (opens in a new tab)</span></a>
+              <button type="button" class="p-explore" aria-expanded="false" aria-controls="proj-forgeai-more">Explore project</button>
+            </div>
+            <div class="p-more" id="proj-forgeai-more">
+              <h4>How I know it works</h4>
+              <p class="p-proof">Across three demos the shipped agents pass 90% to 96% of their test cases with zero hallucinations. The judge checks itself on 16 known answers before every run, and the report says plainly what still fails.</p>
+              <h4>The hardest part</h4>
+              <p class="p-challenge">Small models make confident claims. I made code verify every claim that matters, so a request the documents cannot support gets flagged before an agent is even built.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project reveal" id="proj-minimi-chat-agent" data-skills="agents backend reliability">
+          <span class="num" aria-hidden="true">05</span>
+          <div class="p-head">
+            <h3 class="p-name">minimi Chat Agent</h3>
+            <p class="tags"><span>TypeScript</span><span>Node.js</span><span>Express</span><span>SQLite</span><span>Claude</span><span>Gemini</span><span>Groq</span><span>Tavily</span></p>
+          </div>
+          <div class="p-body">
+            <p class="p-what">A chat agent with web search that remembers your past conversations by date. Ask whether something it told you last Tuesday still holds, and it finds that exchange, pulls out its claims and checks each one again.</p>
+            <div class="p-actions">
+            <a href="https://github.com/Maggiee18/minimi-chat-agent" target="_blank" rel="noopener">Code<span class="sr-only">: minimi Chat Agent (opens in a new tab)</span></a>
+              <button type="button" class="p-explore" aria-expanded="false" aria-controls="proj-minimi-chat-agent-more">Explore project</button>
+            </div>
+            <div class="p-more" id="proj-minimi-chat-agent-more">
+              <h4>How I know it works</h4>
+              <p class="p-proof">I wrote the agent loop myself, about 150 lines with no framework, with parallel searches and fallback across three model providers. 29 tests run it with a scripted fake model, so no keys or network are needed.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project reveal" id="proj-bring-your-batch" data-skills="agents frontend reliability">
+          <span class="num" aria-hidden="true">06</span>
+          <div class="p-head">
+            <h3 class="p-name">Bring Your Batch</h3>
+            <p class="tags"><span>JavaScript</span><span>Claude</span><span>Playwright</span><span>A/B testing</span></p>
+          </div>
+          <div class="p-body">
+            <p class="p-what">A growth product for a campaign to get 500 final year students into a free AI workshop in 7 days on ₹2,000: a referral signup flow, campus leaderboards, an ambassador kit and a growth dashboard with three A/B tests built in.</p>
+            <div class="p-actions">
+            <a href="https://github.com/Maggiee18/bring-your-batch" target="_blank" rel="noopener">Code<span class="sr-only">: Bring Your Batch (opens in a new tab)</span></a>
+              <button type="button" class="p-explore" aria-expanded="false" aria-controls="proj-bring-your-batch-more">Explore project</button>
+            </div>
+            <div class="p-more" id="proj-bring-your-batch-more">
+              <h4>How I know it works</h4>
+              <p class="p-proof">32 of 32 automated checks pass. It got me through the NxtWave Growth Intern assignment round and into the group discussion.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project reveal" id="proj-pitchmirror" data-skills="agents speech backend frontend">
+          <span class="num" aria-hidden="true">07</span>
           <div class="p-head">
             <h3 class="p-name">PitchMirror</h3>
             <p class="tags"><span>Python</span><span>FastAPI</span><span>WebSockets</span><span>Gemini</span><span>Whisper</span><span>MediaPipe</span><span>React</span></p>
@@ -177,7 +234,7 @@
           </div>
         </article>
         <article class="project reveal" id="proj-lenny-growth-assistant" data-skills="agents backend reliability">
-          <span class="num" aria-hidden="true">05</span>
+          <span class="num" aria-hidden="true">08</span>
           <div class="p-head">
             <h3 class="p-name">Lenny Growth Assistant</h3>
             <p class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>Ollama</span><span>Anthropic</span><span>Next.js</span></p>
@@ -196,7 +253,7 @@
         </article>
         <div class="p-group" role="heading" aria-level="3"><span>Applied AI and ML</span><small>Models trained, measured and explained</small></div>
         <article class="project reveal" id="proj-crowdguard" data-skills="ml backend frontend">
-          <span class="num" aria-hidden="true">06</span>
+          <span class="num" aria-hidden="true">09</span>
           <div class="p-head">
             <h3 class="p-name">CrowdGuard</h3>
             <p class="tags"><span>Python</span><span>YOLOv8</span><span>OpenVINO</span><span>PyTorch</span><span>scikit-learn</span><span>OpenCV</span><span>FastAPI</span><span>WebSockets</span><span>React</span><span>Tailwind</span></p>
@@ -216,7 +273,7 @@
           </div>
         </article>
         <article class="project reveal" id="proj-maintenix-ai" data-skills="ml backend reliability frontend">
-          <span class="num" aria-hidden="true">07</span>
+          <span class="num" aria-hidden="true">10</span>
           <div class="p-head">
             <h3 class="p-name">Maintenix AI</h3>
             <p class="tags"><span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span><span>FastAPI</span><span>React</span><span>Docker</span></p>
@@ -234,7 +291,7 @@
           </div>
         </article>
         <article class="project reveal" id="proj-noise-robust-speech-recognition" data-skills="ml speech">
-          <span class="num" aria-hidden="true">08</span>
+          <span class="num" aria-hidden="true">11</span>
           <div class="p-head">
             <h3 class="p-name">Noise robust speech recognition <span class="status">In progress</span></h3>
             <p class="tags"><span>Python</span><span>PyTorch</span><span>LibriSpeech</span><span>MUSAN</span></p>
@@ -251,9 +308,27 @@
             </div>
           </div>
         </article>
-        <div class="p-group" role="heading" aria-level="3"><span>More builds and experiments</span><small>Full stack, games and Android</small></div>
+        <div class="p-group" role="heading" aria-level="3"><span>More builds and experiments</span><small>Full stack, C++, games and Android</small></div>
+        <article class="project reveal" id="proj-unified-engineering-workbench" data-skills="algorithms backend reliability">
+          <span class="num" aria-hidden="true">12</span>
+          <div class="p-head">
+            <h3 class="p-name">Unified Engineering Workbench</h3>
+            <p class="tags"><span>C++17</span><span>std::thread</span><span>CMake</span><span>doctest</span></p>
+          </div>
+          <div class="p-body">
+            <p class="p-what">A one click Windows app with all its logic in C++17: imports CAD and result data with a 3D view, solves a thermal analysis, benchmarks it across CPU cores and models a simulated embedded test bench.</p>
+            <div class="p-actions">
+            <a href="https://github.com/Maggiee18/unified-engineering-workbench" target="_blank" rel="noopener">Code<span class="sr-only">: Unified Engineering Workbench (opens in a new tab)</span></a>
+              <button type="button" class="p-explore" aria-expanded="false" aria-controls="proj-unified-engineering-workbench-more">Explore project</button>
+            </div>
+            <div class="p-more" id="proj-unified-engineering-workbench-more">
+              <h4>How I know it works</h4>
+              <p class="p-proof">A batch of 2,000 solves runs 3.63 times faster on 4 cores with identical results to the serial run, covered by 62 C++ tests.</p>
+            </div>
+          </div>
+        </article>
         <article class="project reveal" id="proj-smart-crowd-management" data-skills="backend frontend">
-          <span class="num" aria-hidden="true">09</span>
+          <span class="num" aria-hidden="true">13</span>
           <div class="p-head">
             <h3 class="p-name">Smart Crowd Management</h3>
             <p class="tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>Socket.io</span></p>
@@ -271,7 +346,7 @@
           </div>
         </article>
         <article class="project reveal" id="proj-gem-cascade" data-skills="algorithms frontend reliability">
-          <span class="num" aria-hidden="true">10</span>
+          <span class="num" aria-hidden="true">14</span>
           <div class="p-head">
             <h3 class="p-name">Gem Cascade</h3>
             <p class="tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></p>
@@ -290,7 +365,7 @@
           </div>
         </article>
         <article class="project reveal" id="proj-finpilot-ai" data-skills="finance frontend">
-          <span class="num" aria-hidden="true">11</span>
+          <span class="num" aria-hidden="true">15</span>
           <div class="p-head">
             <h3 class="p-name">FinPilot AI <span class="status">In progress</span></h3>
             <p class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span></p>
@@ -338,6 +413,7 @@
           <ul class="wins">
             <li>Oracle Certified Professional, Java SE 17 Developer</li>
             <li>MongoDB Associate Developer</li>
+            <li>Juniper Networks Certified Associate, Junos (JNCIA-Junos)</li>
           </ul>
         </article>
         <article class="card reveal">
@@ -374,7 +450,7 @@
         </li>
         <li class="t-item reveal">
           <span class="t-year">2026</span>
-          <div class="t-card"><h3>Building AI applications</h3><p>AI agents, computer vision and full stack apps, including LeadScout, CrowdGuard and a fraud investigation agent for the TigerGraph Hacker House Goa challenge.</p></div>
+          <div class="t-card"><h3>Building AI applications</h3><p>AI agents, computer vision and full stack apps, including LeadScout, CrowdGuard, a fraud investigation agent for the TigerGraph Hacker House Goa challenge, and ForgeAI, an agent that builds and tests other agents.</p></div>
         </li>
         <li class="t-item t-next reveal">
           <span class="t-year">2027</span>
