@@ -61,7 +61,6 @@
       forgeai: ['forgeai', 'forge ai', 'agent factory', 'agent that builds agents', 'oceanai'],
       'minimi chat agent': ['minimi', 'web search', 'chat agent'],
       'bring your batch': ['bring your batch', 'nxtwave', 'growth', 'referral', 'a/b'],
-      'unified engineering workbench': ['workbench', 'c++', 'cpp', 'thermal', 'pass science'],
     }[n] || [];
     return [n, ...extra];
   };
