@@ -293,18 +293,18 @@
         <article class="project reveal" id="proj-noise-robust-speech-recognition" data-skills="ml speech">
           <span class="num" aria-hidden="true">11</span>
           <div class="p-head">
-            <h3 class="p-name">Noise robust speech recognition <span class="status">In progress</span></h3>
-            <p class="tags"><span>Python</span><span>PyTorch</span><span>LibriSpeech</span><span>MUSAN</span></p>
+            <h3 class="p-name">Noise robust speech recognition</h3>
+            <p class="tags"><span>Python</span><span>PyTorch</span><span>LibriSpeech</span><span>MUSAN</span><span>Gradio</span></p>
           </div>
           <div class="p-body">
             <p class="p-what">A speech recognition model built from scratch and tested against real background noise, to measure how much each training technique helps when audio gets messy.</p>
             <div class="p-actions">
-            
+            <a href="https://github.com/Maggiee18/noise-robust-asr" target="_blank" rel="noopener">Code<span class="sr-only">: Noise robust speech recognition (opens in a new tab)</span></a>
               <button type="button" class="p-explore" aria-expanded="false" aria-controls="proj-noise-robust-speech-recognition-more">Explore project</button>
             </div>
             <div class="p-more" id="proj-noise-robust-speech-recognition-more">
               <h4>How I know it works</h4>
-              <p class="p-proof">Baseline CNN-BiLSTM trained on 100 hours of audio: 20.1% word error rate on clean speech, 69.9% in heavy noise. Noise augmented models are training now.</p>
+              <p class="p-proof">Three CNN BiLSTM models trained on 100 hours of LibriSpeech, identical except for augmentation. Training with noise cut the mean word error rate from 42.7% to 22.9% and halved it at 0 dB (67% to 34%). Adding SpecAugment and a trigram language model brings clean speech down to 8.9%. Every gain is checked with a paired bootstrap significance test, and the paper is being written.</p>
             </div>
           </div>
         </article>
